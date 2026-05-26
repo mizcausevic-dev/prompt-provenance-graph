@@ -1,0 +1,17 @@
+{
+  "provenance_version": "0.1",
+  "prompt": {
+    "id": "procurement-assistant",
+    "name": "Procurement Assistant",
+    "version": "1.0.0",
+    "hash": "sha256:0000000000000000000000000000000000000000000000000000000000000001",
+    "content_uri": "https://example.com/prompts/procurement-assistant/v1.0.md",
+    "content_type": "text/markdown"
+  },
+  "lineage": {},
+  "authorship": { "created_by": "miz", "created_at": "2025-09-01T00:00:00Z", "approved_by": "miz", "approved_at": "2025-09-02T00:00:00Z" },
+  "approval": { "state": "approved" },
+  "evaluations": [
+    { "suite": "ragas-faithfulness", "result_uri": "https://example.com/evals/r-1.json", "passed": true, "ran_at": "2025-09-02T00:00:00Z" }
+  ]
+}

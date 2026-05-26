@@ -1,0 +1,21 @@
+{
+  "provenance_version": "0.1",
+  "prompt": {
+    "id": "procurement-assistant",
+    "name": "Procurement Assistant",
+    "version": "1.1.0",
+    "hash": "sha256:0000000000000000000000000000000000000000000000000000000000000002",
+    "content_uri": "https://example.com/prompts/procurement-assistant/v1.1.md",
+    "content_type": "text/markdown"
+  },
+  "lineage": {
+    "parent": "procurement-assistant@1.0.0",
+    "derivation": "patch",
+    "change_summary": "Tightened citation requirement; added page-number rule."
+  },
+  "authorship": { "created_by": "miz", "created_at": "2025-12-01T00:00:00Z", "approved_by": "miz", "approved_at": "2025-12-02T00:00:00Z" },
+  "approval": { "state": "approved" },
+  "evaluations": [
+    { "suite": "ragas-faithfulness", "result_uri": "https://example.com/evals/r-1.1.json", "passed": true, "ran_at": "2025-12-02T00:00:00Z" }
+  ]
+}

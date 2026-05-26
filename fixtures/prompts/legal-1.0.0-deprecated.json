@@ -1,0 +1,15 @@
+{
+  "provenance_version": "0.1",
+  "prompt": {
+    "id": "legal-helper",
+    "name": "Legal Helper",
+    "version": "1.0.0",
+    "hash": "sha256:0000000000000000000000000000000000000000000000000000000000000004",
+    "content_uri": "https://example.com/prompts/legal-helper/v1.0.md",
+    "content_type": "text/markdown"
+  },
+  "lineage": {},
+  "authorship": { "created_by": "miz", "created_at": "2025-04-01T00:00:00Z" },
+  "approval": { "state": "deprecated" },
+  "deprecation": { "deprecated_at": "2025-10-01T00:00:00Z", "reason": "Replaced by RAG flow." }
+}
